@@ -21,6 +21,7 @@ The script recomputes 524 values from the saved series in `results/series/` and 
 | Table 6, oracle diagnostic | Sharpe, turnover; Δ, CI, p | feature IC and forecast IC (need returns); utility gains |
 | Table 7, COVID and sub-periods | all strategies except the index | NIFTY 50 index row |
 | Cost re-pricing and other tests | all values in `table_costs.csv`, `table_tests.csv` (except vs the index), `table_seeds.csv` | test vs the index |
+| Risk-free-rate robustness (Sect. 5.3) | all values, with `scripts/excess_sharpe.py` | – |
 | Fig. 1 | – | index line (the strategy lines can be redrawn from `net`) |
 
 ## 2. Re-run the experiments
