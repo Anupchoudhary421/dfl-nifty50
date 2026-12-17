@@ -1,0 +1,12 @@
+# Exact versions used for the reported run (Python 3.13.18, Linux, CPU only).
+# torch: the run used build 2.15.0+cu132 on CPU only (no GPU); install the CPU wheel of 2.15.0 if preferred.
+numpy==2.5.3
+pandas==3.0.5
+torch==2.15.0
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+cvxpy==1.9.4
+clarabel==0.11.1
+yfinance==1.8.0

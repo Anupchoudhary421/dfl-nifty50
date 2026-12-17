@@ -1,0 +1,31 @@
+# Market data: not redistributable (Yahoo Finance terms). Download with scripts/download_data.py
+notebooks/prices_raw.csv
+*.csv.gz
+data/raw/
+
+# Fresh notebook outputs (published results are in results/)
+notebooks/outputs/
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

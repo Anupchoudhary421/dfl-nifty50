@@ -1,0 +1,26 @@
+# Anonymised for double-blind review. Replace the author entry, add the DOI of the
+# published paper and set the repository URL after acceptance.
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Decision-Focused Learning versus Predict-then-Optimize for Cost-Aware Portfolio Construction: Evidence from NIFTY 50 Stocks (code and results)"
+type: software
+authors:
+  - name: "Anonymous (withheld for review)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+keywords:
+  - decision-focused learning
+  - predict-then-optimize
+  - portfolio optimization
+  - differentiable optimization
+  - transaction costs
+  - NIFTY 50
+preferred-citation:
+  type: conference-paper
+  title: "Decision-Focused Learning versus Predict-then-Optimize for Cost-Aware Portfolio Construction: Evidence from NIFTY 50 Stocks"
+  authors:
+    - name: "Anonymous (withheld for review)"
+  conference:
+    name: "4th International Conference on Computing and Machine Learning (CML 2027)"
+  year: 2027

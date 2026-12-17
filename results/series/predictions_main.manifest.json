@@ -1,0 +1,27 @@
+{
+  "file": "predictions_main.npz",
+  "size": 12926610,
+  "sha256": "bc0cef260365ca995d1bb783f81886da0a2f7862da7e4b0542b3d666ddf9a905",
+  "parts": [
+    {
+      "name": "predictions_main.npz.part01",
+      "size": 4300000,
+      "sha256": "7766237b8bc007b06eaf40341f296ebc8600377d8501e2c9688283f3acb4de35"
+    },
+    {
+      "name": "predictions_main.npz.part02",
+      "size": 4300000,
+      "sha256": "149be5c6bcced6f4bbf58e0fcc8e5a22600fde25901f553b14c6296d7ef7e118"
+    },
+    {
+      "name": "predictions_main.npz.part03",
+      "size": 4300000,
+      "sha256": "4598809c929547824258171dbc8680b5f1008ccb50d2d039e55c7019f5c5a709"
+    },
+    {
+      "name": "predictions_main.npz.part04",
+      "size": 26610,
+      "sha256": "90edc87a337d7585ca8d8a37b4715838e997eb3a0d34201ca4ce5d55ec1bed87"
+    }
+  ]
+}

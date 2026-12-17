@@ -1,0 +1,8 @@
+# Needed only to execute the notebook from the command line (versions used for the reported run).
+# The verification script needs only numpy and pandas.
+jupyter_core==5.9.1
+jupyter_client==8.10.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+jupytext==1.19.8   # optional: converts between notebooks/dfl_nifty50.py and the .ipynb
