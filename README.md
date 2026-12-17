@@ -1,6 +1,6 @@
 # Decision-Focused Learning vs Predict-then-Optimize on NIFTY 50
 
-Code and results for the paper *"Decision-Focused Learning versus Predict-then-Optimize for Cost-Aware Portfolio Construction: Evidence from NIFTY 50 Stocks"*. The paper was prepared for submission to CML 2027, and the authors are anonymised for review.
+Code and results for the paper *"Decision-Focused Learning versus Predict-then-Optimize for Cost-Aware Portfolio Construction: Evidence from NIFTY 50 Stocks"*. The paper was prepared for conference submission.
 
 The study compares two ways of building weekly long-only mean-variance portfolios of 45 NIFTY 50 stocks, with transaction costs:
 - **Predict-then-optimize (PTO):** forecasts are trained for accuracy (MSE).
@@ -18,6 +18,7 @@ DFL is trained through a differentiable optimisation layer written in plain PyTo
 | `notebooks/dfl_nifty50.py` | The same code as a plain Python script ([jupytext](https://jupytext.readthedocs.io) percent format) |
 | `notebooks/dfl_nifty50_executed.ipynb` | The notebook with the outputs of the reported run |
 | `scripts/download_data.py` | Downloads the price data from Yahoo Finance (the data are not redistributed) |
+| `scripts/excess_sharpe.py` | Recomputes Sharpe ratios and DFL–PTO tests in excess of constant risk-free rates of 0%, 3%, 5% and 7% from the saved series (writes `results/tables/table_excess_sharpe.csv`) |
 | `scripts/verify_results.py` | Recomputes the main metrics and bootstrap tests from the saved series, with no data or training needed |
 | `results/tables/` | All result tables (CSV) |
 | `results/figures/` | All figures (PDF and PNG) |
